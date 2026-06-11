@@ -1,0 +1,13 @@
+name: JusteMot
+description: $description
+version: '${version}'
+
+main: fr.Aximoxx.justeMot.Main
+api-version: '1.21'
+
+authors: [ Aximox ]
+commands:
+  JusteMot:
+    description: Lance la recherche de mot
+    aliases: [jm]
+    permission: justemot.start

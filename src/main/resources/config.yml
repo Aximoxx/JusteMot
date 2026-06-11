@@ -1,0 +1,5 @@
+# true = Active le formatage des messages dans le chat
+# false = Désactive le formatage des messages dans le chat
+chat:
+  formatchat: true
+  timer: 60
