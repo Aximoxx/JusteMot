@@ -12,13 +12,17 @@ public final class Main extends JavaPlugin {
         instance = this;
         saveDefaultConfig();
 
+        getLogger().info("§7[§6JusteMot§7] §2Jvous avais manqué ????");
+
         manager = new Manager();
         getServer().getPluginManager().registerEvents(new PlayerListener(), this);
         getCommand("JusteMot").setExecutor(new Command());
+        getCommand("JusteMot").setTabCompleter(new Command());
     }
 
     @Override
     public void onDisable() {
+        getLogger().info("§7[§6JusteMot§7] §cÀ bientôt !");
     }
 
     public boolean isPlaying() { return playing; }

@@ -10,4 +10,4 @@ commands:
   JusteMot:
     description: Lance la recherche de mot
     aliases: [jm]
-    permission: justemot.start
+    permission: justemot.admin
