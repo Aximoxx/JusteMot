@@ -28,19 +28,10 @@ public class PlayerListener implements Listener {
             for (Player player : Bukkit.getOnlinePlayers()) {
                 bar.addPlayer(player);
 
-                new BukkitRunnable() {
-                    int timer = 3;
-                    @Override
-                    public void run() {
-                        if (timer-- == 0){
-                            bar.removeAll();
-                            cancel();
-                        }
-                    }
-                }.runTaskTimer(Main.getInstance(), 0, 20L);
-
                 player.playSound(player.getLocation(), Sound.ITEM_GOAT_HORN_SOUND_1, 1f, 1.2f);
+                Bukkit.getScheduler().runTaskLater(Main.getInstance(), bar::removeAll, 60L);
             }
+
             Bukkit.broadcastMessage("§2" + p.getName() + "§f à trouvé le mot !");
             Bukkit.broadcastMessage("§aIl s'agissait de: §6§l" + Main.getInstance().getManager().getWord());
 
